@@ -6,20 +6,75 @@
     <title>Nineteen Market - Coming Soon</title>
 </head>
 <body>
-    <h1>
-        Welcome to Nineteen Market
-    </h1>
-    <h2>
-        The best place to buy and sell online.
-    </h2>
-    <p>
-        Nineteen Market is a revolutionary platform that connects buyers and sellers in a seamless and efficient manner. With our user-friendly interface and advanced search capabilities, finding what you need has never been easier.
-    </p>
-    <ul>
-        <li>Electronics</li>
-        <li>Fashion</li>
-        <li>Home & Garden</li>
-    </ul>
+    <header>
+        <h1>
+            Welcome to Nineteen Market
+        </h1>
+        <h2>
+            The best place to buy and sell online.
+        </h2>
+        <p>
+            Nineteen Market is a revolutionary platform that connects buyers and sellers in a seamless and efficient manner. With our user-friendly interface and advanced search capabilities, finding what you need has never been easier.
+        </p>
+        <nav>
+            <a href="#categories">Categories</a>
+            <a href="#waitlist">Waitlist</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="categories">
+            <h2>
+                Popular Categories
+            </h2>
+            <article>
+                <h3>
+                    Electronics
+                </h3>
+                <p>
+                    Phones, accessories, and everyday tech.
+                </p>
+            </article>
+            <article>
+                <h3>
+                    Fashion
+                </h3>
+                <p>
+                    Clothing, shoes, and accessories.
+                </p>
+            </article>
+            <article>
+                <h3>
+                    Home & Garden
+                </h3>
+                <p>
+                    Furniture, decor, and gardening supplies.
+                </p>
+            </article>
+        </section>
+        <section id="waitlist">
+            <h2>
+                Join the Waitlist
+            </h2>
+            <p>
+                Be the first to know when we launch! Sign up for our waitlist and receive exclusive updates and offers.
+            </p>
+            <form action="/submit-waitlist" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="user_type">How do you intend to use Nineteen Market?:</label>
+                <select id="user_type" name="user_type" required>
+                    <option value="">Select your role</option>
+                    <option value="buyer">Buyer</option>
+                    <option value="seller">Seller</option>
+                    <option value="errand_partner">Errand Partner</option>
+                </select><br><br>
+                <button type="submit">Join Waitlist</button>
+            </form>
+        </section>
+    </main>
     <a href="https://google.com" target="_blank">Search the web while you wait</a>
 </body>
 </html>
